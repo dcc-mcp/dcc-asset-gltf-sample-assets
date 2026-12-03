@@ -97,8 +97,9 @@ Search and file listing use the upstream recursive GitHub tree, but the skill
 does not check whether GitHub truncated that response. Results can therefore be
 incomplete. Search also returns at most the requested `limit` of models.
 
-Downloads can replace an existing file with the same target name in `output_dir`.
-Choose a separate output directory when retaining an existing file.
+Downloads write each source file by basename and can replace an existing file in
+`output_dir`. Use a separate directory for each download with the same basename;
+an initially empty directory does not prevent later downloads from replacing it.
 
 ## Tools
 

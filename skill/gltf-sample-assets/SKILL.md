@@ -25,5 +25,7 @@ per-model license and credit files with downloaded assets.
 
 Search and file listing use GitHub's recursive tree without checking its
 truncation flag, so results may be incomplete. Search also caps the returned
-models at the requested limit. Downloads can replace a same-name file in the
-output directory; use an empty directory to retain existing files.
+models at the requested limit. Downloads write by basename and can replace an
+existing file in the output directory. Use a separate directory for each download
+with the same basename; an initially empty directory does not prevent a later
+download from replacing the first file.
