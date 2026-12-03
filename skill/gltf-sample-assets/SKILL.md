@@ -22,3 +22,8 @@ metadata:
 
 Use this skill for Khronos glTF sample discovery and downloads. Preserve
 per-model license and credit files with downloaded assets.
+
+Search and file listing use GitHub's recursive tree without checking its
+truncation flag, so results may be incomplete. Search also caps the returned
+models at the requested limit. Downloads can replace a same-name file in the
+output directory; use an empty directory to retain existing files.

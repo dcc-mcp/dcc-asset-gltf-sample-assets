@@ -93,6 +93,10 @@ dccmcp marketplace add dcc-mcp/dcc-asset-gltf-sample-assets
 dccmcp marketplace install dcc-asset-gltf-sample-assets
 ```
 
+Search and file listing use the upstream recursive GitHub tree, but the skill
+does not check whether GitHub truncated that response. Results can therefore be
+incomplete. Search also returns at most the requested `limit` of models.
+
 Downloads can replace an existing file with the same target name in `output_dir`.
 Choose a separate output directory when retaining an existing file.
 
